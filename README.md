@@ -1,25 +1,25 @@
 # Nieve
 
-Nieve：网盘解析下载、开屏跳过、工具中心、应用市场与 Nieve 中性色界面的 Android 工具。3.2.1 汇总 3.1.7 以来的改动：应用市场五个一级页面统一共享元素转场，详情页加入连续收缩的吸顶大标题，今日文章支持封面与应用图标双共享源；主壳四个 Tab 增加衔接动画；公告支持未读与一键已读；更新通道切换到 139 网盘（中国移动云盘），并提供 GitHub / 139 双通道。
+Nieve：网盘解析下载、开屏跳过、工具中心、应用市场与 Nieve 中性色界面的 Android 工具。3.3.0 修复公告、消息、漂流瓶等页面的输入法避让，优化音乐大全推荐、搜索与播放以及影视大全缓存、详情与播放链路，新增版本更新引导与每年 1 月 1 日限定新年彩蛋；保留圆形液态玻璃浮动底栏和 GitHub / 139 双下载通道。
 
 - 应用名：Nieve
 - 开发者：酷安初雪
-- 版本：3.2.1（versionCode 321）
+- 版本：3.3.0（versionCode 330）
 - 源码仓库：<https://github.com/yingxingw/Nieve>
-- 安装包：[Nieve-3.2.1.apk](https://github.com/yingxingw/Nieve/releases/download/v3.2.1/Nieve-3.2.1.apk)
+- 安装包：[Nieve-3.3.0.apk](https://github.com/yingxingw/Nieve/releases/download/v3.3.0/Nieve-3.3.0.apk)
 - 139 网盘（长期下载）：<https://yun.139.com/shareweb/#/w/i/2zwShodnsFo8k>
-- 更新日志：[CHANGELOG.md](CHANGELOG.md)
+- 更新说明：[v3.3.0 Release](https://github.com/yingxingw/Nieve/releases/tag/v3.3.0) · [历史日志](CHANGELOG.md)
 
-> 本次 3.2.1 以 Release 安装包发布，源码分支暂不随版本更新；更新内容、APK 校验值和下载通道以本页和 Release 页为准。
+> 本次 3.3.0 为强制更新，以 Release 安装包发布，源码分支暂不随版本更新；更新内容、APK 校验值和下载通道以本页和 Release 页为准。
 
 Nieve 围绕日常使用和 Android 深度折腾持续迭代，把常用的小工具收进同一个轻量界面，不接入广告 SDK，不做账号系统，也不上传个人数据。
 
 ## 下载
 
 - GitHub Releases（推荐，含历史版本）：<https://github.com/yingxingw/Nieve/releases>
-- 最新安装包：[Nieve-3.2.1.apk](https://github.com/yingxingw/Nieve/releases/download/v3.2.1/Nieve-3.2.1.apk)
+- 最新安装包：[Nieve-3.3.0.apk](https://github.com/yingxingw/Nieve/releases/download/v3.3.0/Nieve-3.3.0.apk)
 - 139 网盘（长期备用）：<https://yun.139.com/shareweb/#/w/i/2zwShodnsFo8k>
-- 更新日志：[CHANGELOG.md](CHANGELOG.md) · [3.1.3–3.1.7 历史日志](docs/更新日志-3.1.3-3.1.7.md)
+- 更新说明：[v3.3.0 Release](https://github.com/yingxingw/Nieve/releases/tag/v3.3.0) · [历史日志](CHANGELOG.md) · [3.1.3–3.1.7 历史日志](docs/更新日志-3.1.3-3.1.7.md)
 
 ## 功能
 
@@ -43,9 +43,9 @@ Nieve 围绕日常使用和 Android 深度折腾持续迭代，把常用的小�
 - 图片工具、文件校验、颜色工具、设备信息、两步验证
 - 修改步数：登录 Zepp / 小米运动账号后调整并同步步数
 - 七猫小说：榜单、搜索、在线阅读、整本下载
-- 影视大全：影片检索、详情与播放
+- 影视大全：影片检索、详情、选集、缓存与播放
 - VIP 解析：内置小T（腾讯视频）、小Q（爱奇艺）、小B（哔哩哔哩）、小Y（优酷）桌面站，可缩放、收藏、切换线路
-- 音乐：搜索、试听与下载，覆盖酷狗音乐、网易云音乐、QQ 音乐
+- 音乐大全：错落推荐分区、综合搜索、收藏、试听、下载与自定义音源
 - 网页源码抓取：输入网址查看页面源码
 - 随机视频：随机刷取短视频内容
 
@@ -65,9 +65,10 @@ Nieve 围绕日常使用和 Android 深度折腾持续迭代，把常用的小�
 ### 界面与动效
 
 - Nieve 中性色主题：浅色页面 `#F7F7F8`、深色页面 `#171717`，卡片与文字层级走统一主题常量
-- 液态玻璃浮动底栏保留，配色、透明度、圆角跟随主题
+- 圆形液态玻璃浮动底栏保留，配色、透明度、圆角跟随主题
 - 首页、解析、功能、设置四个 Tab 带衔接切换动画
 - 应用市场五个页面统一共享元素转场、吸顶标题连续缩放与今日文章纵向展开
+- 公告评论、消息回复与漂流瓶输入适配键盘避让；搜索提交后自动收起键盘
 - 页面切换、选中、展开收起统一使用位移与淡入淡出，避免夸张缩放和弹跳
 - 流畅模式：按低内存设备或手动开关关闭残留模糊与阴影，缩短过渡，保留纯色条目
 
